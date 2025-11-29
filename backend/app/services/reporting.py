@@ -153,6 +153,26 @@ class ReportingService:
         )
         # Ensure reciprocal case files include the current relationships
         self.case_graph.refresh_relationship_references(case_id, detailed_report.get("relationships", []))
+        # Also persist a per-case graph payload for visualization and per-case analysis
+        try:
+            graph_payload = self.case_graph.build_graph_for_case(case_id, include_cross_case=False)
+            graph_path = self.case_graph.persist_case_graph(case_id, graph_payload)
+            detailed_report["graph_path"] = str(graph_path)
+        except Exception as e:
+            print(f"[Reporting] Warning: Failed to persist case graph for {case_id}: {e}")
+        # Update case metadata with graph path
+        try:
+            case_meta_path = settings.case_data_dir / case_id / "case_meta.json"
+            meta = {}
+            if case_meta_path.exists():
+                try:
+                    meta = json.loads(case_meta_path.read_text(encoding='utf-8'))
+                except Exception:
+                    meta = {}
+            meta["graph_path"] = detailed_report.get("graph_path")
+            case_meta_path.write_text(json.dumps(meta, indent=2), encoding='utf-8')
+        except Exception:
+            pass
         
         # Save basic summary for API response
         summary_path = settings.reports_dir / f"{case_id}_summary.json"
@@ -367,7 +387,6 @@ class ReportingService:
             if not text:
                 return "No textual content available to summarize.", warning
             # Split to sentences
-            import re
             sentences = re.split(r'(?<=[.!?]) +', text)
             if len(sentences) <= 6:
                 return "\n".join([s.strip() for s in sentences[:6]]), warning

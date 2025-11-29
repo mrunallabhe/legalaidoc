@@ -700,6 +700,80 @@
           "2025-11-28"
         ]
       }
+    },
+    {
+      "source": "421b20c40e1d4689a421366093175c31",
+      "target": "1849dbbb914649359c883c4086d7d774",
+      "reasons": [
+        "⚡ Matching event types: location_exit",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "location_exit"
+        ],
+        "dates": [
+          "2025-02-28",
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "421b20c40e1d4689a421366093175c31",
+      "target": "1c292850887f4f0eb90e0377c0a151d5",
+      "reasons": [
+        "⚡ Matching event types: location_exit",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "location_exit"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "421b20c40e1d4689a421366093175c31",
+      "target": "2d105a5c22a341bcbde665cf65d8f66c",
+      "reasons": [
+        "⚡ Matching event types: location_exit",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "location_exit"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "421b20c40e1d4689a421366093175c31",
+      "target": "38cc0a2547c54765b4c1052f2749fd3f",
+      "reasons": [
+        "⚡ Matching event types: location_exit",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "location_exit"
+        ],
+        "dates": [
+          "2025-02-28",
+          "2025-11-29"
+        ]
+      }
     }
   ],
   "evidence_relationships": []

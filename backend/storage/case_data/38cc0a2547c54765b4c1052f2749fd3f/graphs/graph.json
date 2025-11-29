@@ -1,0 +1,60 @@
+{
+  "generated_at": "2025-11-29T02:04:29.026912",
+  "nodes": [
+    {
+      "id": "location:baner-main-road",
+      "label": "Baner Main Road",
+      "type": "location",
+      "cases": [
+        "38cc0a2547c54765b4c1052f2749fd3f"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:chaturshringi-police-station",
+      "label": "Chaturshringi Police Station",
+      "type": "location",
+      "cases": [
+        "38cc0a2547c54765b4c1052f2749fd3f"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:city",
+      "label": "City",
+      "type": "location",
+      "cases": [
+        "38cc0a2547c54765b4c1052f2749fd3f"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:honda-city",
+      "label": "Honda City",
+      "type": "location",
+      "cases": [
+        "38cc0a2547c54765b4c1052f2749fd3f"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:pune",
+      "label": "Pune",
+      "type": "location",
+      "cases": [
+        "38cc0a2547c54765b4c1052f2749fd3f"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:sus-road",
+      "label": "Sus Road",
+      "type": "location",
+      "cases": [
+        "38cc0a2547c54765b4c1052f2749fd3f"
+      ],
+      "count": 1
+    }
+  ],
+  "edges": []
+}

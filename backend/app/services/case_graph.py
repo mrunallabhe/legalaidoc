@@ -18,6 +18,7 @@ class CaseGraphService:
 
     def __init__(self) -> None:
         self.reports_dir: Path = settings.reports_dir
+        self.case_data_dir: Path = settings.case_data_dir
 
     # ------------------------------------------------------------------
     # Public APIs
@@ -63,6 +64,39 @@ class CaseGraphService:
         """
         case_facts = list(self._load_existing_case_facts().items())
         return self._build_entity_graph(case_facts)
+
+    def build_graph_for_case(self, case_id: str, include_cross_case: bool = False) -> dict:
+        """
+        Build a per-case graph payload containing entities and relationships inside a single case.
+        When include_cross_case is True, also include relationships to other cases (reference cases in edges).
+        """
+        try:
+            # Load case data from reports directory; fallback to summary
+            path = self._case_report_path(case_id)
+            if not path.exists():
+                # Case not processed yet - return empty graph
+                return {"generated_at": datetime.utcnow().isoformat(), "nodes": [], "edges": []}
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            return {"generated_at": datetime.utcnow().isoformat(), "nodes": [], "edges": []}
+
+        # Build graph using the case facts, optionally include cross-case edges
+        case_facts = [(case_id, self._extract_case_facts(data))]
+        if include_cross_case:
+            other_facts = self._load_existing_case_facts(exclude_case_id=case_id)
+            case_facts.extend(list(other_facts.items()))
+        graph = self._build_entity_graph(case_facts)
+        return graph
+
+    def persist_case_graph(self, case_id: str, graph: dict) -> Path:
+        """Persist per-case entity graph JSON under case data directory.
+        Returns the path to the saved graph file.
+        """
+        graph_dir = self.case_data_dir / case_id / "graphs"
+        graph_dir.mkdir(parents=True, exist_ok=True)
+        graph_path = graph_dir / "graph.json"
+        graph_path.write_text(json.dumps(graph, indent=2, ensure_ascii=False), encoding="utf-8")
+        return graph_path
 
     # ------------------------------------------------------------------
     # Case fact loading / extraction
@@ -283,9 +317,9 @@ class CaseGraphService:
         for case_id, facts in case_facts:
             persons = set(facts.get("persons") or [])
             locations = set(facts.get("locations") or [])
+            files = facts.get("files") or []
             person_label_map = facts.get("person_labels", {}) or {}
             location_label_map = facts.get("location_labels", {}) or {}
-            summary = (facts.get("summary_text") or "")[:300]
 
             for key in persons:
                 person_cases[key].add(case_id)
@@ -296,30 +330,55 @@ class CaseGraphService:
                 if key not in location_labels:
                     location_labels[key] = location_label_map.get(key, key)
 
-            if not persons or not locations:
+            if not files:
                 continue
 
-            for person in persons:
-                for location in locations:
-                    if not person or not location:
-                        continue
-                    link_key = (person, location)
-                    entry = edge_cases.setdefault(
-                        link_key,
-                        {
-                            "cases": set(),
-                            "details": [],
-                        },
+            for entry_idx, file_entry in enumerate(files):
+                file_persons = file_entry.get("persons") or []
+                file_locations = file_entry.get("locations") or []
+                if not file_locations:
+                    fallback_label = (
+                        file_entry.get("file")
+                        or file_entry.get("filename")
+                        or f"Document {entry_idx + 1}"
                     )
-                    if case_id not in entry["cases"]:
+                    if fallback_label:
+                        fallback_label = f"{fallback_label} (doc)"
+                        file_locations = [fallback_label]
+                if not file_persons or not file_locations:
+                    continue
+
+                for raw_person in file_persons:
+                    person_key, person_label = self._canonicalize_value(raw_person)
+                    if not person_key:
+                        continue
+                    person_cases[person_key].add(case_id)
+                    person_labels.setdefault(person_key, person_label)
+
+                    for raw_location in file_locations:
+                        location_key, location_label = self._canonicalize_value(raw_location)
+                        if not location_key:
+                            continue
+                        location_cases[location_key].add(case_id)
+                        location_labels.setdefault(location_key, location_label)
+
+                        link_key = (person_key, location_key)
+                        entry = edge_cases.setdefault(
+                            link_key,
+                            {
+                                "cases": set(),
+                                "details": [],
+                            },
+                        )
                         entry["cases"].add(case_id)
-                        if summary:
-                            entry["details"].append(
-                                {
-                                    "case_id": case_id,
-                                    "summary": summary,
-                                }
-                            )
+                        entry["details"].append(
+                            {
+                                "case_id": case_id,
+                                "file": file_entry.get("file") or file_entry.get("filename"),
+                                "classification": (file_entry.get("classification") or {}).get("label"),
+                                "summary": (file_entry.get("summary") or "")[:240],
+                            }
+                        )
 
         nodes = []
         for key, cases in sorted(person_cases.items(), key=lambda x: x[0]):
@@ -347,12 +406,15 @@ class CaseGraphService:
         edges = []
         for (person, location), payload in edge_cases.items():
             edge_id = self._edge_id(person, location)
+            detail_count = len(payload["details"])
+            edge_label = f"{detail_count} doc{'s' if detail_count != 1 else ''}"
             edges.append(
                 {
                     "id": edge_id,
                     "source": self._entity_node_id("person", person),
                     "target": self._entity_node_id("location", location),
-                    "weight": len(payload["cases"]),
+                    "weight": max(1, detail_count),
+                    "label": edge_label,
                     "cases": sorted(payload["cases"]),
                     "case_details": payload["details"][:10],
                     "person": person_labels.get(person, person),
@@ -392,6 +454,12 @@ class CaseGraphService:
             keys.add(key)
             labels.setdefault(key, cleaned)
         return keys, labels
+
+    def _canonicalize_value(self, value: Optional[str]) -> Tuple[Optional[str], Optional[str]]:
+        cleaned = self._clean_value(value)
+        if not cleaned:
+            return None, None
+        return cleaned.lower(), cleaned
 
     def _display_entities(self, keys: List[str], primary_map: Dict[str, str], secondary_map: Dict[str, str]) -> List[str]:
         display = []

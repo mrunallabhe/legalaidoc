@@ -1,0 +1,641 @@
+{
+  "generated_at": "2025-11-29T02:10:13.708477",
+  "nodes": [
+    {
+      "id": "person:accused",
+      "label": "accused",
+      "type": "person",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "person:akash-verma",
+      "label": "Akash Verma",
+      "type": "person",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "person:complainant",
+      "label": "complainant",
+      "type": "person",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "person:priya-sharma",
+      "label": "Priya Sharma",
+      "type": "person",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "person:rohan-kulkarni",
+      "label": "Rohan Kulkarni",
+      "type": "person",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:citycare-hospital",
+      "label": "CityCare Hospital",
+      "type": "location",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:fc-road",
+      "label": "FC Road",
+      "type": "location",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:modern-colony",
+      "label": "Modern Colony",
+      "type": "location",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:pune",
+      "label": "Pune",
+      "type": "location",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:sai-apartment",
+      "label": "Sai Apartment",
+      "type": "location",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:sai-apartment-main-gate",
+      "label": "Sai Apartment Main Gate",
+      "type": "location",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:shivaji-nagar-police-station",
+      "label": "Shivaji Nagar Police Station",
+      "type": "location",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "count": 1
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge:akash-verma:fc-road",
+      "source": "person:akash-verma",
+      "target": "location:fc-road",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Akash Verma",
+      "location": "FC Road"
+    },
+    {
+      "id": "edge:akash-verma:modern-colony",
+      "source": "person:akash-verma",
+      "target": "location:modern-colony",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Akash Verma",
+      "location": "Modern Colony"
+    },
+    {
+      "id": "edge:akash-verma:pune",
+      "source": "person:akash-verma",
+      "target": "location:pune",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Akash Verma",
+      "location": "Pune"
+    },
+    {
+      "id": "edge:akash-verma:sai-apartment",
+      "source": "person:akash-verma",
+      "target": "location:sai-apartment",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Akash Verma",
+      "location": "Sai Apartment"
+    },
+    {
+      "id": "edge:akash-verma:shivaji-nagar-police-station",
+      "source": "person:akash-verma",
+      "target": "location:shivaji-nagar-police-station",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Akash Verma",
+      "location": "Shivaji Nagar Police Station"
+    },
+    {
+      "id": "edge:priya-sharma:fc-road",
+      "source": "person:priya-sharma",
+      "target": "location:fc-road",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Priya Sharma",
+      "location": "FC Road"
+    },
+    {
+      "id": "edge:priya-sharma:modern-colony",
+      "source": "person:priya-sharma",
+      "target": "location:modern-colony",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Priya Sharma",
+      "location": "Modern Colony"
+    },
+    {
+      "id": "edge:priya-sharma:pune",
+      "source": "person:priya-sharma",
+      "target": "location:pune",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Priya Sharma",
+      "location": "Pune"
+    },
+    {
+      "id": "edge:priya-sharma:sai-apartment",
+      "source": "person:priya-sharma",
+      "target": "location:sai-apartment",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Priya Sharma",
+      "location": "Sai Apartment"
+    },
+    {
+      "id": "edge:priya-sharma:shivaji-nagar-police-station",
+      "source": "person:priya-sharma",
+      "target": "location:shivaji-nagar-police-station",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Priya Sharma",
+      "location": "Shivaji Nagar Police Station"
+    },
+    {
+      "id": "edge:rohan-kulkarni:fc-road",
+      "source": "person:rohan-kulkarni",
+      "target": "location:fc-road",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Rohan Kulkarni",
+      "location": "FC Road"
+    },
+    {
+      "id": "edge:rohan-kulkarni:modern-colony",
+      "source": "person:rohan-kulkarni",
+      "target": "location:modern-colony",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Rohan Kulkarni",
+      "location": "Modern Colony"
+    },
+    {
+      "id": "edge:rohan-kulkarni:pune",
+      "source": "person:rohan-kulkarni",
+      "target": "location:pune",
+      "weight": 2,
+      "label": "2 docs",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        },
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "med_01.txt",
+          "classification": "medical_report",
+          "summary": "HOSPITAL MEDICAL INJURY REPORT\n\nCase Reference: CR-5541/2025\nPatient Name: Rohan Kulkarni\nAge: 29\nDate of Examination: 14 March 2025\nHospital: CityCare Hospital, Pune\n\nFindings:\n- 3 cm deep cut wound on left arm\n- Caused by: sharp object (l"
+        }
+      ],
+      "person": "Rohan Kulkarni",
+      "location": "Pune"
+    },
+    {
+      "id": "edge:rohan-kulkarni:sai-apartment",
+      "source": "person:rohan-kulkarni",
+      "target": "location:sai-apartment",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Rohan Kulkarni",
+      "location": "Sai Apartment"
+    },
+    {
+      "id": "edge:rohan-kulkarni:shivaji-nagar-police-station",
+      "source": "person:rohan-kulkarni",
+      "target": "location:shivaji-nagar-police-station",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "Rohan Kulkarni",
+      "location": "Shivaji Nagar Police Station"
+    },
+    {
+      "id": "edge:accused:fc-road",
+      "source": "person:accused",
+      "target": "location:fc-road",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "accused",
+      "location": "FC Road"
+    },
+    {
+      "id": "edge:accused:modern-colony",
+      "source": "person:accused",
+      "target": "location:modern-colony",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "accused",
+      "location": "Modern Colony"
+    },
+    {
+      "id": "edge:accused:pune",
+      "source": "person:accused",
+      "target": "location:pune",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "accused",
+      "location": "Pune"
+    },
+    {
+      "id": "edge:accused:sai-apartment",
+      "source": "person:accused",
+      "target": "location:sai-apartment",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "accused",
+      "location": "Sai Apartment"
+    },
+    {
+      "id": "edge:accused:shivaji-nagar-police-station",
+      "source": "person:accused",
+      "target": "location:shivaji-nagar-police-station",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "accused",
+      "location": "Shivaji Nagar Police Station"
+    },
+    {
+      "id": "edge:complainant:fc-road",
+      "source": "person:complainant",
+      "target": "location:fc-road",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "complainant",
+      "location": "FC Road"
+    },
+    {
+      "id": "edge:complainant:modern-colony",
+      "source": "person:complainant",
+      "target": "location:modern-colony",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "complainant",
+      "location": "Modern Colony"
+    },
+    {
+      "id": "edge:complainant:pune",
+      "source": "person:complainant",
+      "target": "location:pune",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "complainant",
+      "location": "Pune"
+    },
+    {
+      "id": "edge:complainant:sai-apartment",
+      "source": "person:complainant",
+      "target": "location:sai-apartment",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "complainant",
+      "location": "Sai Apartment"
+    },
+    {
+      "id": "edge:complainant:shivaji-nagar-police-station",
+      "source": "person:complainant",
+      "target": "location:shivaji-nagar-police-station",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Shivaji Nagar Police Station, Pune\nFIR No: 118/2025\nDate: 14 March 2025\nTime: 08:45 PM\n\nComplainant:\nName: Rohan Kulkarni\nAddress: Flat 203, Sai Apartment, FC Road, Pune\nPhone: 9876543210\n\nAcc"
+        }
+      ],
+      "person": "complainant",
+      "location": "Shivaji Nagar Police Station"
+    },
+    {
+      "id": "edge:rohan-kulkarni:citycare-hospital",
+      "source": "person:rohan-kulkarni",
+      "target": "location:citycare-hospital",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "ff45444f599c477ea1d459edd8662f66"
+      ],
+      "case_details": [
+        {
+          "case_id": "ff45444f599c477ea1d459edd8662f66",
+          "file": "med_01.txt",
+          "classification": "medical_report",
+          "summary": "HOSPITAL MEDICAL INJURY REPORT\n\nCase Reference: CR-5541/2025\nPatient Name: Rohan Kulkarni\nAge: 29\nDate of Examination: 14 March 2025\nHospital: CityCare Hospital, Pune\n\nFindings:\n- 3 cm deep cut wound on left arm\n- Caused by: sharp object (l"
+        }
+      ],
+      "person": "Rohan Kulkarni",
+      "location": "CityCare Hospital"
+    }
+  ]
+}

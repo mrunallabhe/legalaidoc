@@ -1,0 +1,15 @@
+{
+  "case_id": "4ff3466a7c624f998c0010192b2e24a0",
+  "title": null,
+  "description": null,
+  "created_at": "2025-11-29T01:15:55.485986",
+  "files": [
+    "cctv_01.txt",
+    "fir_01.txt",
+    "medical_01.txt",
+    "scene_01.txt",
+    "witness_01.txt",
+    "witness_02.txt"
+  ],
+  "graph_path": null
+}

@@ -1,0 +1,12 @@
+{
+  "case_id": "1c292850887f4f0eb90e0377c0a151d5",
+  "title": null,
+  "description": null,
+  "created_at": "2025-11-29T01:36:34.854779",
+  "files": [
+    "CCTV_Analysis_Handbag_Snatch.txt",
+    "FIR_121_2025_Handbag_Snatch.txt",
+    "Medical_Report_Handbag_Snatch_Victim.txt"
+  ],
+  "graph_path": "storage\\case_data\\1c292850887f4f0eb90e0377c0a151d5\\graphs\\graph.json"
+}

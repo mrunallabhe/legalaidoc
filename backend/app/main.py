@@ -5,7 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-from app.api import routes_evidence, routes_reports
+from app.api import routes_evidence, routes_reports, routes_cases
 from app.config import settings
 
 
@@ -25,6 +25,8 @@ app.add_middleware(
 
 app.include_router(routes_evidence.router, prefix="/evidence", tags=["evidence"])
 app.include_router(routes_reports.router, prefix="/reports", tags=["reports"])
+# `routes_cases` already defines paths starting with `/cases`, so no prefix is needed here.
+app.include_router(routes_cases.router, tags=["cases"])
 
 # Serve frontend static files
 frontend_path = Path(__file__).parent.parent.parent / "frontend"

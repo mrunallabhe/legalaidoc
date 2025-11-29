@@ -49,6 +49,20 @@ class CaseFilesResponse(BaseModel):
     files: list[str]
 
 
+class CaseCreateRequest(BaseModel):
+    title: str | None = None
+    description: str | None = None
+
+
+class CaseMetaResponse(BaseModel):
+    case_id: str
+    title: str | None = None
+    description: str | None = None
+    created_at: datetime
+    files: list[str] = []
+    graph_path: str | None = None
+
+
 class ReportSummary(BaseModel):
     case_id: str
     generated_at: datetime

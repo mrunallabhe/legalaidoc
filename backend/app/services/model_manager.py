@@ -316,7 +316,7 @@ class ModelManager:
                 if not entity_text or len(entity_text) < 2:
                     continue
                 # Skip if it's just formatting characters
-                if all(c in '═║─│•\-\*' for c in entity_text):
+                if all(c in "═║─│•-*" for c in entity_text):
                     continue
                 # Skip bullet points
                 if entity_text.startswith("•") or entity_text.startswith("-") or entity_text.startswith("*"):
@@ -353,7 +353,6 @@ class ModelManager:
             print(f"spaCy NER extraction error: {e}")
 
         # Last resort: regex heuristic
-        import re
         entities = []
         for match in re.finditer(r"\b([A-Z][a-z]+(?:\s+[A-Z][a-z]+)*)\b", text[:2000]):
             entities.append({

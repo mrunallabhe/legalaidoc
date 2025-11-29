@@ -1381,6 +1381,34 @@
     },
     {
       "source": "907fe4e2614e4a0cb7477da441454e2d",
+      "target": "1c292850887f4f0eb90e0377c0a151d5",
+      "reasons": [
+        "📍 Same location: Sai Apartment",
+        "🗡️ Same weapon type: Knife",
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Sai Apartment"
+        ],
+        "weapons": [
+          "Knife"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ],
+        "dates": [
+          "2025-03-28",
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "907fe4e2614e4a0cb7477da441454e2d",
       "target": "9bc6495f1a3a4f53bbcb8238b64b928d",
       "reasons": [
         "🗡️ Same weapon type: Knife, sharp",
@@ -1397,6 +1425,30 @@
         "events": [
           "location_exit",
           "observation"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "907fe4e2614e4a0cb7477da441454e2d",
+      "target": "2d105a5c22a341bcbde665cf65d8f66c",
+      "reasons": [
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
         ],
         "dates": [
           "2025-11-28"
@@ -1513,6 +1565,64 @@
         "events": [
           "location_exit",
           "observation"
+        ]
+      }
+    },
+    {
+      "source": "907fe4e2614e4a0cb7477da441454e2d",
+      "target": "0fe895b119cd47cabca9ad0aa34ba6d9",
+      "reasons": [
+        "⚡ Matching event types: violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "907fe4e2614e4a0cb7477da441454e2d",
+      "target": "1849dbbb914649359c883c4086d7d774",
+      "reasons": [
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "907fe4e2614e4a0cb7477da441454e2d",
+      "target": "38cc0a2547c54765b4c1052f2749fd3f",
+      "reasons": [
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
         ]
       }
     }

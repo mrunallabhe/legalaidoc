@@ -459,7 +459,6 @@ If no inconsistencies found, return an empty array [].
                 return llm_conflicts
             else:
                 # Fallback: extract JSON from markdown or text
-                import re
                 json_match = re.search(r'\[.*\]', response, re.DOTALL)
                 if json_match:
                     llm_conflicts = json.loads(json_match.group(0))
@@ -646,7 +645,6 @@ Return as a JSON array of strings, e.g., ["Recommendation 1", "Recommendation 2"
             )
 
             # Try to parse JSON
-            import re
             if response.lower().startswith("llm reasoning error"):
                 self._record_llm_error("LLM missing-evidence suggestions", response)
                 return []

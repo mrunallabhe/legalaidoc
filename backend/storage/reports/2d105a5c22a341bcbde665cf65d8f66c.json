@@ -1,0 +1,1635 @@
+{
+  "case_id": "2d105a5c22a341bcbde665cf65d8f66c",
+  "generated_at": "2025-11-29T01:46:42.468951",
+  "timeline_events": [
+    {
+      "timestamp": "2025-08-29T19:30:00",
+      "source": "general_document_0:Case_Report_Input.pdf",
+      "description": "Sandeep Kulkarni, his 19-year-old daughter, Meera Kulkarni, had left home around 7:30 PM to go to a nearby stationery shop but did not return"
+    },
+    {
+      "timestamp": "2025-08-29T20:45:00",
+      "source": "general_document_0:Case_Report_Input.pdf",
+      "description": "Case Narrative – Missing Person & Assault Case (Detailed Paragraph Report) On the evening of 16 August 2025, around 8:45 PM, a disturbance was reported near Lotus Garden Residency, Baner, Pune"
+    },
+    {
+      "timestamp": "2025-08-29T20:53:00",
+      "source": "CCTV",
+      "description": "ent, the argument escalated, and the man forcefully pushed Meera into the car before speeding away toward Pashan Road"
+    },
+    {
+      "timestamp": "2025-08-29T20:55:00",
+      "source": "general_document_0:Case_Report_Input.pdf",
+      "description": "Around 8:55 PM, the security guard of Lotus Garden Residency, Shankar Pawar, reported seeing a white Swift car parked near Gate 2 of the society"
+    },
+    {
+      "timestamp": "2025-08-29T20:56:00",
+      "source": "CCTV",
+      "description": "The security cabin CCTV also captured the car leaving at 8:56 PM"
+    },
+    {
+      "timestamp": "2025-08-29T21:05:00",
+      "source": "Witness",
+      "description": "Manjula Patil, stated that she saw the same white Swift stopping briefly near the entrance of Baner Lane around 9:05 PM"
+    },
+    {
+      "timestamp": "2025-08-29T22:20:00",
+      "source": "Witness",
+      "description": "Manjula Patil, stated that she saw the same white Swift stopping briefly near the entrance of Baner Lane around 9:05 PM"
+    },
+    {
+      "timestamp": "2025-08-29T22:45:00",
+      "source": "Medical",
+      "description": "The Medical Examination Report (10:45 PM) states that Meera suffered: (a) multiple abrasions on both wrists indicating restraint marks, (b) a 2 cm cut wound on the right forearm likely caused by a sha"
+    },
+    {
+      "timestamp": "2025-08-29T23:20:00",
+      "source": "CCTV",
+      "description": "The initial FIR, filed by her father at the Baner Police Station at 11:20 PM, includes charges under IPC Sections 354 (assault on woman), 363 (kidnapping), 323 (voluntarily causing hurt), and 506 (cri"
+    }
+  ],
+  "inconsistencies": [],
+  "missing_evidence": [
+    "Collect phone records and call logs if applicable.",
+    "Obtain statements from neighbors and nearby residents.",
+    "Verify alibis and cross-check with CCTV timestamps."
+  ],
+  "extracted_content": [
+    {
+      "file_type": "document",
+      "classification": {
+        "label": "general_document",
+        "confidence": 0.5,
+        "method": "fallback"
+      },
+      "extracted_text": "Case Narrative – Missing Person & Assault Case (Detailed Paragraph Report)\nOn the evening of 16 August 2025, around 8:45 PM, a disturbance was reported near Lotus Garden\nResidency, Baner, Pune. According to the complainant, Mr. Sandeep Kulkarni, his 19-year-old\ndaughter, Meera Kulkarni, had left home around 7:30 PM to go to a nearby stationery shop but did\nnot return. Sandeep stated that Meera had earlier mentioned receiving repeated messages from an\nacquaintance named Rohit Malhotra, aged 24, who had been attempting to meet her for the past\nseveral days despite her refusal. Around 8:55 PM, the security guard of Lotus Garden Residency,\nShankar Pawar, reported seeing a white Swift car parked near Gate 2 of the society. He noticed\nMeera arguing with a young man near the vehicle. He described the man as wearing a blue jacket\nand black jeans. As per his statement, the argument escalated, and the man forcefully pushed\nMeera into the car before speeding away toward Pashan Road.\nShortly after the incident, society CCTV footage from Camera ID C-07 recorded at 8:53 PM shows\na girl matching Meera’s appearance standing near Gate 2, visibly distressed. A male subject\napproaches her, grabs her wrist, and after a brief struggle, forces her toward the vehicle. The\nfootage is slightly blurred, but the number plate appears to partially read MH12—5. The security\ncabin CCTV also captured the car leaving at 8:56 PM. A shopkeeper from the nearby grocery shop,\nMrs. Manjula Patil, stated that she saw the same white Swift stopping briefly near the entrance of\nBaner Lane around 9:05 PM. She recalled Meera shouting for help before the car sped off again.\nAt 10:20 PM, Meera was found near the Pashan Highway service road by a passerby. She was\nconscious but in shock and had multiple visible injuries. She was immediately taken to CityCare\nMulti-Specialty Hospital. The Medical Examination Report (10:45 PM) states that Meera suffered:\n(a) multiple abrasions on both wrists indicating restraint marks, (b) a 2 cm cut wound on the right\nforearm likely caused by a sharp object, (c) bruising on the left shoulder due to blunt force, and (d)\nsigns of acute psychological distress. No fractures or internal injuries were detected. Meera\nreported that Rohit had confronted her, accused her of ignoring him, and attempted to take her\nforcibly. She managed to escape when the vehicle slowed near the service road.\nThe initial FIR, filed by her father at the Baner Police Station at 11:20 PM, includes charges under\nIPC Sections 354 (assault on woman), 363 (kidnapping), 323 (voluntarily causing hurt), and 506\n(criminal intimidation). Police have seized the CCTV footage, recorded witness statements, and\ninitiated technical surveillance to locate the suspect’s mobile phone and vehicle. Investigators are\nalso checking for any prior complaints against Rohit Malhotra. The case is currently under active\ninvestigation.",
+      "entities": [
+        {
+          "entity": "the evening",
+          "label": "TIME",
+          "start": 78,
+          "end": 89
+        },
+        {
+          "entity": "16 August 2025",
+          "label": "DATE",
+          "start": 93,
+          "end": 107
+        },
+        {
+          "entity": "around 8:45 PM",
+          "label": "TIME",
+          "start": 109,
+          "end": 123
+        },
+        {
+          "entity": "Lotus Garden\nResidency",
+          "label": "FAC",
+          "start": 157,
+          "end": 179
+        },
+        {
+          "entity": "Baner",
+          "label": "PERSON",
+          "start": 181,
+          "end": 186
+        },
+        {
+          "entity": "Pune",
+          "label": "GPE",
+          "start": 188,
+          "end": 192
+        },
+        {
+          "entity": "Sandeep Kulkarni",
+          "label": "PERSON",
+          "start": 228,
+          "end": 244
+        },
+        {
+          "entity": "19-year-old",
+          "label": "DATE",
+          "start": 250,
+          "end": 261
+        },
+        {
+          "entity": "Meera Kulkarni",
+          "label": "ORG",
+          "start": 272,
+          "end": 286
+        },
+        {
+          "entity": "around 7:30 PM",
+          "label": "TIME",
+          "start": 302,
+          "end": 316
+        },
+        {
+          "entity": "Meera",
+          "label": "ORG",
+          "start": 391,
+          "end": 396
+        },
+        {
+          "entity": "Rohit Malhotra",
+          "label": "PERSON",
+          "start": 474,
+          "end": 488
+        },
+        {
+          "entity": "several days",
+          "label": "DATE",
+          "start": 548,
+          "end": 560
+        },
+        {
+          "entity": "Around 8:55 PM",
+          "label": "TIME",
+          "start": 582,
+          "end": 596
+        },
+        {
+          "entity": "Lotus Garden Residency",
+          "label": "FAC",
+          "start": 620,
+          "end": 642
+        },
+        {
+          "entity": "Shankar Pawar",
+          "label": "PERSON",
+          "start": 644,
+          "end": 657
+        },
+        {
+          "entity": "Gate 2",
+          "label": "FAC",
+          "start": 705,
+          "end": 711
+        },
+        {
+          "entity": "Meera",
+          "label": "PERSON",
+          "start": 739,
+          "end": 744
+        },
+        {
+          "entity": "Meera",
+          "label": "GPE",
+          "start": 927,
+          "end": 932
+        },
+        {
+          "entity": "Pashan Road",
+          "label": "FAC",
+          "start": 974,
+          "end": 985
+        },
+        {
+          "entity": "CCTV",
+          "label": "ORG",
+          "start": 1023,
+          "end": 1027
+        },
+        {
+          "entity": "Camera ID C-07",
+          "label": "ORG",
+          "start": 1041,
+          "end": 1055
+        },
+        {
+          "entity": "8:53 PM",
+          "label": "TIME",
+          "start": 1068,
+          "end": 1075
+        },
+        {
+          "entity": "Meera",
+          "label": "PERSON",
+          "start": 1098,
+          "end": 1103
+        },
+        {
+          "entity": "Gate 2",
+          "label": "FAC",
+          "start": 1131,
+          "end": 1137
+        },
+        {
+          "entity": "CCTV",
+          "label": "ORG",
+          "start": 1373,
+          "end": 1377
+        },
+        {
+          "entity": "8:56 PM",
+          "label": "TIME",
+          "start": 1411,
+          "end": 1418
+        },
+        {
+          "entity": "Manjula Patil",
+          "label": "PERSON",
+          "start": 1468,
+          "end": 1481
+        },
+        {
+          "entity": "Baner Lane",
+          "label": "PERSON",
+          "start": 1562,
+          "end": 1572
+        },
+        {
+          "entity": "around 9:05 PM",
+          "label": "TIME",
+          "start": 1573,
+          "end": 1587
+        },
+        {
+          "entity": "10:20 PM",
+          "label": "TIME",
+          "start": 1660,
+          "end": 1668
+        },
+        {
+          "entity": "Meera",
+          "label": "GPE",
+          "start": 1670,
+          "end": 1675
+        },
+        {
+          "entity": "Pashan Highway",
+          "label": "FAC",
+          "start": 1695,
+          "end": 1709
+        },
+        {
+          "entity": "CityCare",
+          "label": "PRODUCT",
+          "start": 1833,
+          "end": 1841
+        },
+        {
+          "entity": "Multi-Specialty Hospital",
+          "label": "ORG",
+          "start": 1842,
+          "end": 1866
+        },
+        {
+          "entity": "The Medical Examination Report",
+          "label": "ORG",
+          "start": 1868,
+          "end": 1898
+        },
+        {
+          "entity": "10:45 PM",
+          "label": "TIME",
+          "start": 1900,
+          "end": 1908
+        },
+        {
+          "entity": "Meera",
+          "label": "GPE",
+          "start": 1922,
+          "end": 1927
+        },
+        {
+          "entity": "2 cm",
+          "label": "QUANTITY",
+          "start": 2010,
+          "end": 2014
+        },
+        {
+          "entity": "Rohit",
+          "label": "ORG",
+          "start": 2249,
+          "end": 2254
+        },
+        {
+          "entity": "FIR",
+          "label": "ORG",
+          "start": 2421,
+          "end": 2424
+        },
+        {
+          "entity": "the Baner Police Station",
+          "label": "ORG",
+          "start": 2449,
+          "end": 2473
+        },
+        {
+          "entity": "11:20 PM",
+          "label": "TIME",
+          "start": 2477,
+          "end": 2485
+        },
+        {
+          "entity": "IPC Sections",
+          "label": "ORG",
+          "start": 2510,
+          "end": 2522
+        },
+        {
+          "entity": "354",
+          "label": "PRODUCT",
+          "start": 2523,
+          "end": 2526
+        },
+        {
+          "entity": "363",
+          "label": "CARDINAL",
+          "start": 2547,
+          "end": 2550
+        },
+        {
+          "entity": "323",
+          "label": "CARDINAL",
+          "start": 2565,
+          "end": 2568
+        },
+        {
+          "entity": "506",
+          "label": "CARDINAL",
+          "start": 2601,
+          "end": 2604
+        },
+        {
+          "entity": "CCTV",
+          "label": "ORG",
+          "start": 2653,
+          "end": 2657
+        },
+        {
+          "entity": "Rohit Malhotra",
+          "label": "PERSON",
+          "start": 2848,
+          "end": 2862
+        }
+      ],
+      "objects_detected": [],
+      "ocr_text": "",
+      "timestamps": [
+        "8:45 PM",
+        "7:30 PM",
+        "8:55 PM",
+        "8:53 PM",
+        "8:56 PM",
+        "9:05 PM",
+        "10:20 PM",
+        "10:45 PM",
+        "11:20 PM",
+        "August"
+      ],
+      "locations": [
+        "Baner Lane",
+        "Baner Police Station",
+        "CityCare",
+        "Lotus Garden\nResidency",
+        "Lotus Garden Residency",
+        "Multi-Specialty Hospital",
+        "Pashan Highway",
+        "Pashan Road",
+        "Pune",
+        "The Medical Examination Report",
+        "the Baner Police Station"
+      ],
+      "summary": "Case Narrative – Missing Person & Assault Case (Detailed Paragraph Report)\nOn the evening of 16 August 2025, around 8:45 PM, a disturbance was reported near Lotus Garden\nResidency, Baner, Pune. According to the complainant, Mr. Sandeep Kulkarni, his 19-year-old\ndaughter, Meera Kulkarni, had left home around 7:30 PM to go to a nearby stationery shop but did\nnot return. Sandeep stated that Meera had earlier mentioned receiving repeated messages from an\nacquaintance named Rohit Malhotra, aged 24, w...",
+      "filename": "unknown",
+      "dates": [
+        "August"
+      ],
+      "events": [
+        {
+          "event": "saw the same white Swift stopping briefly near the entrance of\nBaner Lane around",
+          "type": "observation",
+          "context": "grocery shop,\nMrs. Manjula Patil, stated that she saw the same white Swift stopping briefly near the entrance of\nBaner Lane around 9:05 PM. She recalled Meera shouting for help bef"
+        },
+        {
+          "event": "hit",
+          "type": "violence",
+          "context": "ng repeated messages from an\nacquaintance named Rohit Malhotra, aged 24, who had been attempting to mee"
+        },
+        {
+          "event": "hit",
+          "type": "violence",
+          "context": "rden Residency,\nShankar Pawar, reported seeing a white Swift car parked near Gate 2 of the society. He "
+        },
+        {
+          "event": "hit",
+          "type": "violence",
+          "context": "Mrs. Manjula Patil, stated that she saw the same white Swift stopping briefly near the entrance of\nBane"
+        },
+        {
+          "event": "hit",
+          "type": "violence",
+          "context": "nal injuries were detected. Meera\nreported that Rohit had confronted her, accused her of ignoring him, "
+        },
+        {
+          "event": "hit",
+          "type": "violence",
+          "context": "\nalso checking for any prior complaints against Rohit Malhotra. The case is currently under active\ninve"
+        },
+        {
+          "event": "left home around",
+          "type": "location_exit",
+          "context": "ni, his 19-year-old\ndaughter, Meera Kulkarni, had left home around 7:30 PM to go to a nearby stationery shop but did"
+        },
+        {
+          "event": "left shoulder due to blunt force",
+          "type": "location_exit",
+          "context": "ely caused by a sharp object, (c) bruising on the left shoulder due to blunt force, and (d)\nsigns of acute psychological distress. N"
+        }
+      ],
+      "legal_entities": {
+        "ipc_sections": [],
+        "fir_numbers": [],
+        "mlc_numbers": [],
+        "hospital_names": [
+          "Specialty Hospital"
+        ],
+        "vehicle_numbers": [],
+        "injury_terms": [
+          "cut wound",
+          "blunt force"
+        ]
+      },
+      "persons": [
+        "IPC Sections",
+        "Manjula Patil",
+        "Meera Kulkarni",
+        "Rohit Malhotra",
+        "Sandeep Kulkarni",
+        "Shankar Pawar",
+        "accused",
+        "complainant"
+      ],
+      "injuries": [
+        "blunt force",
+        "cut wound"
+      ],
+      "weapons": [
+        "sharp object"
+      ],
+      "camera_id": null
+    }
+  ],
+  "warnings": [
+    "LLM inconsistency detection skipped: OpenAI key missing or disabled."
+  ],
+  "evidence_map": {
+    "case_persons": [
+      "IPC Sections",
+      "Manjula Patil",
+      "Meera Kulkarni",
+      "Rohit Malhotra",
+      "Sandeep Kulkarni",
+      "Shankar Pawar",
+      "accused",
+      "complainant"
+    ],
+    "case_locations": [
+      "Baner Lane",
+      "Baner Police Station",
+      "CityCare",
+      "Lotus Garden\nResidency",
+      "Lotus Garden Residency",
+      "Multi-Specialty Hospital",
+      "Pashan Highway",
+      "Pashan Road",
+      "Pune",
+      "The Medical Examination Report",
+      "the Baner Police Station"
+    ],
+    "case_timestamps": [
+      "10:20 PM",
+      "10:45 PM",
+      "11:20 PM",
+      "7:30 PM",
+      "8:45 PM",
+      "8:53 PM",
+      "8:55 PM",
+      "8:56 PM",
+      "9:05 PM",
+      "August",
+      "PM"
+    ],
+    "case_injuries": [
+      "blunt force",
+      "cut wound"
+    ],
+    "case_weapons": [
+      "sharp object"
+    ],
+    "ipc_sections": [],
+    "fir_numbers": [],
+    "mlc_numbers": [],
+    "hospital_names": [
+      "Specialty Hospital"
+    ],
+    "vehicle_numbers": [],
+    "files": [
+      {
+        "file": "unknown",
+        "type": "document",
+        "classification": {
+          "label": "general_document",
+          "confidence": 0.5,
+          "method": "fallback"
+        },
+        "summary": "Case Narrative – Missing Person & Assault Case (Detailed Paragraph Report)\nOn the evening of 16 August 2025, around 8:45 PM, a disturbance was reported near Lotus Garden\nResidency, Baner, Pune. According to the complainant, Mr. Sandeep Kulkarni, his 19-year-old\ndaughter, Meera Kulkarni, had left home around 7:30 PM to go to a nearby stationery shop but did\nnot return. Sandeep stated that Meera had earlier mentioned receiving repeated messages from an\nacquaintance named Rohit Malhotra, aged 24, w",
+        "persons": [
+          "IPC Sections",
+          "Manjula Patil",
+          "Meera Kulkarni",
+          "Rohit Malhotra",
+          "Sandeep Kulkarni",
+          "Shankar Pawar",
+          "accused",
+          "complainant"
+        ],
+        "locations": [
+          "Baner Lane",
+          "Baner Police Station",
+          "CityCare",
+          "Lotus Garden\nResidency",
+          "Lotus Garden Residency",
+          "Multi-Specialty Hospital",
+          "Pashan Highway",
+          "Pashan Road",
+          "Pune",
+          "The Medical Examination Report",
+          "the Baner Police Station"
+        ],
+        "timestamps": [
+          "8:45 PM",
+          "7:30 PM",
+          "8:55 PM",
+          "8:53 PM",
+          "8:56 PM",
+          "9:05 PM",
+          "10:20 PM",
+          "10:45 PM",
+          "11:20 PM",
+          "August"
+        ],
+        "injuries": [
+          "blunt force",
+          "cut wound"
+        ],
+        "weapons": [
+          "sharp object"
+        ],
+        "legal_entities": {
+          "ipc_sections": [],
+          "fir_numbers": [],
+          "mlc_numbers": [],
+          "hospital_names": [
+            "Specialty Hospital"
+          ],
+          "vehicle_numbers": [],
+          "injury_terms": [
+            "cut wound",
+            "blunt force"
+          ]
+        }
+      }
+    ],
+    "consolidated_text": "Case Narrative – Missing Person & Assault Case (Detailed Paragraph Report)\nOn the evening of 16 August 2025, around 8:45 PM, a disturbance was reported near Lotus Garden\nResidency, Baner, Pune. According to the complainant, Mr. Sandeep Kulkarni, his 19-year-old\ndaughter, Meera Kulkarni, had left home around 7:30 PM to go to a nearby stationery shop but did\nnot return. Sandeep stated that Meera had earlier mentioned receiving repeated messages from an\nacquaintance named Rohit Malhotra, aged 24, who had been attempting to meet her for the past\nseveral days despite her refusal. Around 8:55 PM, the security guard of Lotus Garden Residency,\nShankar Pawar, reported seeing a white Swift car parked near Gate 2 of the society. He noticed\nMeera arguing with a young man near the vehicle. He described the man as wearing a blue jacket\nand black jeans. As per his statement, the argument escalated, and the man forcefully pushed\nMeera into the car before speeding away toward Pashan Road.\nShortly after the incident, society CCTV footage from Camera ID C-07 recorded at 8:53 PM shows\na girl matching Meera’s appearance standing near Gate 2, visibly distressed. A male subject\napproaches her, grabs her wrist, and after a brief struggle, forces her toward the vehicle. The\nfootage is slightly blurred, but the number plate appears to partially read MH12—5. The security\ncabin CCTV also captured the car leaving at 8:56 PM. A shopkeeper from the nearby grocery shop,\nMrs. Manjula Patil, stated that she saw the same white Swift stopping briefly near the entrance of\nBaner Lane around 9:05 PM. She recalled Meera shouting for help before the car sped off again.\nAt 10:20 PM, Meera was found near the Pashan Highway service road by a passerby. She was\nconscious but in shock and had multiple visible injuries. She was immediately taken to CityCare\nMulti-Specialty Hospital. The Medical Examination Report (10:45 PM) states that Meera suffered:\n(a) multiple abrasions on both wrists indicating restraint marks, (b) a 2 cm cut wound on the right\nforearm likely caused by a sharp object, (c) bruising on the left shoulder due to blunt force, and (d)\nsigns of acute psychological distress. No fractures or internal injuries were detected. Meera\nreported that Rohit had confronted her, accused her of ignoring him, and attempted to take her\nforcibly. She managed to escape when the vehicle slowed near the service road.\nThe initial FIR, filed by her father at the Baner Police Station at 11:20 PM, includes charges under\nIPC Sections 354 (assault on woman), 363 (kidnapping), 323 (voluntarily causing hurt), and 506\n(criminal intimidation). Police have seized the CCTV footage, recorded witness statements, and\ninitiated technical surveillance to locate the suspect’s mobile phone and vehicle. Investigators are\nalso checking for any prior complaints against Rohit Malhotra. The case is currently under active\ninvestigation.",
+    "entity_files": {
+      "persons": {
+        "IPC Sections": [
+          "unknown"
+        ],
+        "Manjula Patil": [
+          "unknown"
+        ],
+        "Meera Kulkarni": [
+          "unknown"
+        ],
+        "Rohit Malhotra": [
+          "unknown"
+        ],
+        "Sandeep Kulkarni": [
+          "unknown"
+        ],
+        "Shankar Pawar": [
+          "unknown"
+        ],
+        "accused": [
+          "unknown"
+        ],
+        "complainant": [
+          "unknown"
+        ]
+      },
+      "locations": {
+        "Baner Lane": [
+          "unknown"
+        ],
+        "Baner Police Station": [
+          "unknown"
+        ],
+        "CityCare": [
+          "unknown"
+        ],
+        "Lotus Garden\nResidency": [
+          "unknown"
+        ],
+        "Lotus Garden Residency": [
+          "unknown"
+        ],
+        "Multi-Specialty Hospital": [
+          "unknown"
+        ],
+        "Pashan Highway": [
+          "unknown"
+        ],
+        "Pashan Road": [
+          "unknown"
+        ],
+        "Pune": [
+          "unknown"
+        ],
+        "The Medical Examination Report": [
+          "unknown"
+        ],
+        "the Baner Police Station": [
+          "unknown"
+        ]
+      },
+      "timestamps": {
+        "8:45 PM": [
+          "unknown"
+        ],
+        "7:30 PM": [
+          "unknown"
+        ],
+        "8:55 PM": [
+          "unknown"
+        ],
+        "8:53 PM": [
+          "unknown"
+        ],
+        "8:56 PM": [
+          "unknown"
+        ],
+        "9:05 PM": [
+          "unknown"
+        ],
+        "10:20 PM": [
+          "unknown"
+        ],
+        "10:45 PM": [
+          "unknown"
+        ],
+        "11:20 PM": [
+          "unknown"
+        ],
+        "August": [
+          "unknown"
+        ]
+      },
+      "injuries": {
+        "blunt force": [
+          "unknown"
+        ],
+        "cut wound": [
+          "unknown"
+        ]
+      },
+      "weapons": {
+        "sharp object": [
+          "unknown"
+        ]
+      }
+    }
+  },
+  "case_summary": "Case Narrative – Missing Person & Assault Case (Detailed Paragraph Report)\nOn the evening of 16 August 2025, around 8:45 PM, a disturbance was reported near Lotus Garden\nResidency, Baner, Pune.\nSandeep stated that Meera had earlier mentioned receiving repeated messages from an\nacquaintance named Rohit Malhotra, aged 24, who had been attempting to meet her for the past\nseveral days despite her refusal.\nAs per his statement, the argument escalated, and the man forcefully pushed\nMeera into the car before speeding away toward Pashan Road.\nShortly after the incident, society CCTV footage from Camera ID C-07 recorded at 8:53 PM shows\na girl matching Meera’s appearance standing near Gate 2, visibly distressed.\nThe Medical Examination Report (10:45 PM) states that Meera suffered:\n(a) multiple abrasions on both wrists indicating restraint marks, (b) a 2 cm cut wound on the right\nforearm likely caused by a sharp object, (c) bruising on the left shoulder due to blunt force, and (d)\nsigns of acute psychological distress.\nShe managed to escape when the vehicle slowed near the service road.\nThe initial FIR, filed by her father at the Baner Police Station at 11:20 PM, includes charges under\nIPC Sections 354 (assault on woman), 363 (kidnapping), 323 (voluntarily causing hurt), and 506\n(criminal intimidation).",
+  "relationships": [
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "2d645081c6dd426c8f794598cf9f2dab",
+      "reasons": [
+        "👤 Same person: accused, complainant",
+        "📍 Same location: Pune",
+        "🗡️ Same weapon type: sharp object",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 6,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "accused",
+          "complainant"
+        ],
+        "locations": [
+          "Pune"
+        ],
+        "weapons": [
+          "sharp object"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "60dada902f3b4ad794c770152f7bb3db",
+      "reasons": [
+        "👤 Same person: accused, complainant",
+        "📍 Same location: Pune",
+        "🗡️ Same weapon type: sharp object",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 6,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "accused",
+          "complainant"
+        ],
+        "locations": [
+          "Pune"
+        ],
+        "weapons": [
+          "sharp object"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "a2d7bfa13a2e40eda43e81d0ee08cb0f",
+      "reasons": [
+        "👤 Same person: accused, complainant",
+        "📍 Same location: Pune",
+        "🗡️ Same weapon type: sharp object",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 6,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "accused",
+          "complainant"
+        ],
+        "locations": [
+          "Pune"
+        ],
+        "weapons": [
+          "sharp object"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "bd2180c11a154f99b995b1f01951d221",
+      "reasons": [
+        "👤 Same person: accused, complainant",
+        "📍 Same location: Pune",
+        "🗡️ Same weapon type: sharp object",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 6,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "accused",
+          "complainant"
+        ],
+        "locations": [
+          "Pune"
+        ],
+        "weapons": [
+          "sharp object"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "d8f5b91c649e4e72a35c329af86fa387",
+      "reasons": [
+        "👤 Same person: accused, complainant",
+        "📍 Same location: Pune",
+        "🗡️ Same weapon type: sharp object",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 6,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "accused",
+          "complainant"
+        ],
+        "locations": [
+          "Pune"
+        ],
+        "weapons": [
+          "sharp object"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "ff45444f599c477ea1d459edd8662f66",
+      "reasons": [
+        "👤 Same person: accused, complainant",
+        "📍 Same location: Pune",
+        "🗡️ Same weapon type: sharp object",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 6,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "accused",
+          "complainant"
+        ],
+        "locations": [
+          "Pune"
+        ],
+        "weapons": [
+          "sharp object"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "e4d1315946fc44c1b133f604df51a8d0",
+      "reasons": [
+        "📍 Same location: Pune",
+        "🗡️ Same weapon type: sharp object",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 5,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "weapons": [
+          "sharp object"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "0fa864a92a084855a36d166010344266",
+      "reasons": [
+        "📍 Same location: Pune",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "117347727ad546efb234773dc3a4264d",
+      "reasons": [
+        "📍 Same location: Pune",
+        "🩺 Similar injuries: blunt force",
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "injuries": [
+          "blunt force"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "1c292850887f4f0eb90e0377c0a151d5",
+      "reasons": [
+        "👤 Same person: accused, complainant",
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "accused",
+          "complainant"
+        ],
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "2da656a093564c708be9d1bdd7d88469",
+      "reasons": [
+        "📍 Same location: Pune",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "671b87b349b14e1582526bcb04e76911",
+      "reasons": [
+        "📍 Same location: Pune",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "89a9965eabef4abc8cacfc87db8fd84f",
+      "reasons": [
+        "👤 Same person: accused, complainant",
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "accused",
+          "complainant"
+        ],
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "953aed710060452ca4d28ab54fa3fa13",
+      "reasons": [
+        "📍 Same location: Pune",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "9af52f2fd96146099b42c941b12cc85e",
+      "reasons": [
+        "📍 Same location: Pune",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "9bc6495f1a3a4f53bbcb8238b64b928d",
+      "reasons": [
+        "👤 Same person: complainant",
+        "🩺 Similar injuries: blunt force",
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "complainant"
+        ],
+        "injuries": [
+          "blunt force"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "ae64a58fae574e64a1a9d005f29075ee",
+      "reasons": [
+        "📍 Same location: Pune",
+        "🩺 Similar injuries: blunt force",
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "injuries": [
+          "blunt force"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "c3097a3e223d41a0ad5ad233e2775be3",
+      "reasons": [
+        "👤 Same person: accused, complainant",
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "accused",
+          "complainant"
+        ],
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "dcbb258ce4f44b53992f268bbc077d61",
+      "reasons": [
+        "📍 Same location: Pune",
+        "🩺 Similar injuries: blunt force",
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "injuries": [
+          "blunt force"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "f444f19078c74aa884df5db8e13dfb25",
+      "reasons": [
+        "📍 Same location: Pune",
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "013d906c35ba4770ad3d7f35d5fbce59",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "096863c0eb3e41e4ab7df15714e6492b",
+      "reasons": [
+        "👤 Same person: complainant",
+        "🩺 Similar injuries: blunt force",
+        "⚡ Matching event types: location_exit, observation"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "complainant"
+        ],
+        "injuries": [
+          "blunt force"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "11f483d2360e4fb8bf9e36c15262f899",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28",
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "1849dbbb914649359c883c4086d7d774",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "38cc0a2547c54765b4c1052f2749fd3f",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "43efee19bae440f782902f33559bdd90",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "6a70dc446e2544ac8128950463fa46d3",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "907fe4e2614e4a0cb7477da441454e2d",
+      "reasons": [
+        "🩺 Similar injuries: cut wound",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "injuries": [
+          "cut wound"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "a5451944f62844469bf185052abb6215",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "cafac347ceb242ca91b8be019da1bb52",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28",
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "debb88929f3b410285adf76100b52249",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "e6d701fdc63e4860b2a1ddeed422f171",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "0fe895b119cd47cabca9ad0aa34ba6d9",
+      "reasons": [
+        "⚡ Matching event types: violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "2d105a5c22a341bcbde665cf65d8f66c",
+      "target": "421b20c40e1d4689a421366093175c31",
+      "reasons": [
+        "⚡ Matching event types: location_exit",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "location_exit"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    }
+  ],
+  "evidence_relationships": []
+}

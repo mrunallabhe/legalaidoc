@@ -1433,6 +1433,61 @@
     },
     {
       "source": "9bc6495f1a3a4f53bbcb8238b64b928d",
+      "target": "1c292850887f4f0eb90e0377c0a151d5",
+      "reasons": [
+        "👤 Same person: complainant",
+        "🗡️ Same weapon type: Knife, weapon",
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "complainant"
+        ],
+        "weapons": [
+          "Knife",
+          "weapon"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "9bc6495f1a3a4f53bbcb8238b64b928d",
+      "target": "2d105a5c22a341bcbde665cf65d8f66c",
+      "reasons": [
+        "👤 Same person: complainant",
+        "🩺 Similar injuries: blunt force",
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "complainant"
+        ],
+        "injuries": [
+          "blunt force"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "9bc6495f1a3a4f53bbcb8238b64b928d",
       "target": "907fe4e2614e4a0cb7477da441454e2d",
       "reasons": [
         "🗡️ Same weapon type: Knife, sharp",
@@ -1662,6 +1717,62 @@
       "shared_entities": {
         "events": [
           "location_exit"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "9bc6495f1a3a4f53bbcb8238b64b928d",
+      "target": "0fe895b119cd47cabca9ad0aa34ba6d9",
+      "reasons": [
+        "🗡️ Same weapon type: weapon",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "weapons": [
+          "weapon"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "9bc6495f1a3a4f53bbcb8238b64b928d",
+      "target": "1849dbbb914649359c883c4086d7d774",
+      "reasons": [
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "location_exit",
+          "observation"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "9bc6495f1a3a4f53bbcb8238b64b928d",
+      "target": "38cc0a2547c54765b4c1052f2749fd3f",
+      "reasons": [
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "location_exit",
+          "observation"
         ],
         "dates": [
           "2025-11-28"

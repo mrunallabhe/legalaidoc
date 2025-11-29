@@ -1,6 +1,7 @@
 from pathlib import Path
 from uuid import uuid4
 from typing import List
+from datetime import datetime
 import zipfile
 
 from fastapi import APIRouter, BackgroundTasks, File, UploadFile, HTTPException
@@ -33,6 +34,21 @@ async def upload_evidence(file: UploadFile = File(...)) -> EvidenceIngestRespons
     target_path.write_bytes(content)
     # Validate file type and basic checks
     ingest_meta = pipeline.ingestion.validate(target_path)
+    # Write base case meta for this single-file case
+    meta_path = settings.case_data_dir / case_id / "case_meta.json"
+    try:
+        import json
+        meta = {
+            "case_id": case_id,
+            "title": None,
+            "description": None,
+            "created_at": datetime.utcnow().isoformat(),
+            "files": [file.filename],
+            "graph_path": None,
+        }
+        meta_path.write_text(json.dumps(meta, indent=2), encoding="utf-8")
+    except Exception:
+        pass
     return EvidenceIngestResponse(
         case_id=case_id,
         filename=file.filename,
@@ -79,6 +95,22 @@ async def upload_evidence_folder(files: List[UploadFile] = File(...)) -> FolderU
             filenames.append(file.filename)
             stored_paths.append(str(target_path))
             _ = pipeline.ingestion.validate(target_path)
+
+    # Save case meta
+    meta_path = settings.case_data_dir / case_id / "case_meta.json"
+    try:
+        import json
+        meta = {
+            "case_id": case_id,
+            "title": None,
+            "description": None,
+            "created_at": datetime.utcnow().isoformat(),
+            "files": filenames,
+            "graph_path": None,
+        }
+        meta_path.write_text(json.dumps(meta, indent=2), encoding="utf-8")
+    except Exception:
+        pass
 
     return FolderUploadResponse(
         case_id=case_id,

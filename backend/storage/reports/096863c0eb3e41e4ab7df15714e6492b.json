@@ -1058,6 +1058,53 @@
     },
     {
       "source": "096863c0eb3e41e4ab7df15714e6492b",
+      "target": "1c292850887f4f0eb90e0377c0a151d5",
+      "reasons": [
+        "👤 Same person: complainant",
+        "🗡️ Same weapon type: Knife, weapon",
+        "⚡ Matching event types: location_exit, observation"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "complainant"
+        ],
+        "weapons": [
+          "Knife",
+          "weapon"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ]
+      }
+    },
+    {
+      "source": "096863c0eb3e41e4ab7df15714e6492b",
+      "target": "2d105a5c22a341bcbde665cf65d8f66c",
+      "reasons": [
+        "👤 Same person: complainant",
+        "🩺 Similar injuries: blunt force",
+        "⚡ Matching event types: location_exit, observation"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "complainant"
+        ],
+        "injuries": [
+          "blunt force"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ]
+      }
+    },
+    {
+      "source": "096863c0eb3e41e4ab7df15714e6492b",
       "target": "dcbb258ce4f44b53992f268bbc077d61",
       "reasons": [
         "🗡️ Same weapon type: Knife, knife, weapon",

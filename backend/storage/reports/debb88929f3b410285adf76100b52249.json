@@ -660,6 +660,38 @@
     },
     {
       "source": "debb88929f3b410285adf76100b52249",
+      "target": "1849dbbb914649359c883c4086d7d774",
+      "reasons": [
+        "👤 Same person: Aarohi Deshmukh, Raghav Patil",
+        "📍 Same location: Baner Main Road, Chaturshringi Police Station, Pune, Sus Road",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "Aarohi Deshmukh",
+          "Raghav Patil"
+        ],
+        "locations": [
+          "Baner Main Road",
+          "Chaturshringi Police Station",
+          "Pune",
+          "Sus Road"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-02-28",
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "debb88929f3b410285adf76100b52249",
       "target": "421b20c40e1d4689a421366093175c31",
       "reasons": [
         "👤 Same person: Aarohi Deshmukh Date",
@@ -1186,6 +1218,79 @@
     },
     {
       "source": "debb88929f3b410285adf76100b52249",
+      "target": "1c292850887f4f0eb90e0377c0a151d5",
+      "reasons": [
+        "📍 Same location: PUNE",
+        "⚡ Matching event types: location_exit",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "PUNE"
+        ],
+        "events": [
+          "location_exit"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "debb88929f3b410285adf76100b52249",
+      "target": "2d105a5c22a341bcbde665cf65d8f66c",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "debb88929f3b410285adf76100b52249",
+      "target": "38cc0a2547c54765b4c1052f2749fd3f",
+      "reasons": [
+        "📍 Same location: Baner Main Road, Chaturshringi Police Station, Honda City, Pune, Sus Road",
+        "⚡ Matching event types: location_exit, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Baner Main Road",
+          "Chaturshringi Police Station",
+          "Honda City",
+          "Pune",
+          "Sus Road"
+        ],
+        "events": [
+          "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-02-28",
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "debb88929f3b410285adf76100b52249",
       "target": "907fe4e2614e4a0cb7477da441454e2d",
       "reasons": [
         "⚡ Matching event types: location_exit, violence",
@@ -1218,6 +1323,24 @@
         ],
         "dates": [
           "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "debb88929f3b410285adf76100b52249",
+      "target": "0fe895b119cd47cabca9ad0aa34ba6d9",
+      "reasons": [
+        "⚡ Matching event types: violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 2,
+      "similarity": 0.0,
+      "shared_entities": {
+        "events": [
+          "violence"
+        ],
+        "dates": [
+          "2025-11-29"
         ]
       }
     }

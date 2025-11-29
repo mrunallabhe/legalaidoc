@@ -1521,6 +1521,38 @@
     },
     {
       "source": "43efee19bae440f782902f33559bdd90",
+      "target": "1c292850887f4f0eb90e0377c0a151d5",
+      "reasons": [
+        "📍 Same location: CityCare Hospital, FC Road, PUNE, Sai Apartment, Shivaji Nagar Police Station",
+        "🗡️ Same weapon type: Knife, weapon",
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 4,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "CityCare Hospital",
+          "FC Road",
+          "PUNE",
+          "Sai Apartment",
+          "Shivaji Nagar Police Station"
+        ],
+        "weapons": [
+          "Knife",
+          "weapon"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "43efee19bae440f782902f33559bdd90",
       "target": "ae64a58fae574e64a1a9d005f29075ee",
       "reasons": [
         "📍 Same location: Pune, Sai Apartment, Shivaji Nagar Police Station",
@@ -1700,6 +1732,100 @@
         ],
         "events": [
           "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "43efee19bae440f782902f33559bdd90",
+      "target": "0fe895b119cd47cabca9ad0aa34ba6d9",
+      "reasons": [
+        "🗡️ Same weapon type: weapon",
+        "⚡ Matching event types: violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "weapons": [
+          "weapon"
+        ],
+        "events": [
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "43efee19bae440f782902f33559bdd90",
+      "target": "1849dbbb914649359c883c4086d7d774",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "43efee19bae440f782902f33559bdd90",
+      "target": "2d105a5c22a341bcbde665cf65d8f66c",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28"
+        ]
+      }
+    },
+    {
+      "source": "43efee19bae440f782902f33559bdd90",
+      "target": "38cc0a2547c54765b4c1052f2749fd3f",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
           "violence"
         ],
         "dates": [

@@ -1,0 +1,553 @@
+{
+  "generated_at": "2025-11-29T02:18:08.606832",
+  "nodes": [
+    {
+      "id": "person:aarohi-deshmukh",
+      "label": "Aarohi Deshmukh",
+      "type": "person",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "person:aarohi-deshmukh-date",
+      "label": "Aarohi Deshmukh Date",
+      "type": "person",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "person:morning-evidence",
+      "label": "Morning Evidence",
+      "type": "person",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "person:neelima-deshmukh",
+      "label": "Neelima Deshmukh",
+      "type": "person",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "person:neelima-deshmukh-relation",
+      "label": "Neelima Deshmukh Relation",
+      "type": "person",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "person:raghav-patil",
+      "label": "Raghav Patil",
+      "type": "person",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:baner-main-road",
+      "label": "Baner Main Road",
+      "type": "location",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:chaturshringi-police-station",
+      "label": "Chaturshringi Police Station",
+      "type": "location",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:honda-city",
+      "label": "Honda City",
+      "type": "location",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:medical-01-txt-doc",
+      "label": "medical_01.txt (doc)",
+      "type": "location",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:pune",
+      "label": "Pune",
+      "type": "location",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:residency",
+      "label": "Residency",
+      "type": "location",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:residency-date",
+      "label": "Residency Date",
+      "type": "location",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    },
+    {
+      "id": "location:sus-road",
+      "label": "Sus Road",
+      "type": "location",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "count": 1
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge:aarohi-deshmukh:chaturshringi-police-station",
+      "source": "person:aarohi-deshmukh",
+      "target": "location:chaturshringi-police-station",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Aarohi Deshmukh",
+      "location": "Chaturshringi Police Station"
+    },
+    {
+      "id": "edge:aarohi-deshmukh:honda-city",
+      "source": "person:aarohi-deshmukh",
+      "target": "location:honda-city",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Aarohi Deshmukh",
+      "location": "Honda City"
+    },
+    {
+      "id": "edge:aarohi-deshmukh:pune",
+      "source": "person:aarohi-deshmukh",
+      "target": "location:pune",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Aarohi Deshmukh",
+      "location": "Pune"
+    },
+    {
+      "id": "edge:aarohi-deshmukh:residency",
+      "source": "person:aarohi-deshmukh",
+      "target": "location:residency",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Aarohi Deshmukh",
+      "location": "Residency"
+    },
+    {
+      "id": "edge:neelima-deshmukh:chaturshringi-police-station",
+      "source": "person:neelima-deshmukh",
+      "target": "location:chaturshringi-police-station",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Neelima Deshmukh",
+      "location": "Chaturshringi Police Station"
+    },
+    {
+      "id": "edge:neelima-deshmukh:honda-city",
+      "source": "person:neelima-deshmukh",
+      "target": "location:honda-city",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Neelima Deshmukh",
+      "location": "Honda City"
+    },
+    {
+      "id": "edge:neelima-deshmukh:pune",
+      "source": "person:neelima-deshmukh",
+      "target": "location:pune",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Neelima Deshmukh",
+      "location": "Pune"
+    },
+    {
+      "id": "edge:neelima-deshmukh:residency",
+      "source": "person:neelima-deshmukh",
+      "target": "location:residency",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Neelima Deshmukh",
+      "location": "Residency"
+    },
+    {
+      "id": "edge:neelima-deshmukh-relation:chaturshringi-police-station",
+      "source": "person:neelima-deshmukh-relation",
+      "target": "location:chaturshringi-police-station",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Neelima Deshmukh Relation",
+      "location": "Chaturshringi Police Station"
+    },
+    {
+      "id": "edge:neelima-deshmukh-relation:honda-city",
+      "source": "person:neelima-deshmukh-relation",
+      "target": "location:honda-city",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Neelima Deshmukh Relation",
+      "location": "Honda City"
+    },
+    {
+      "id": "edge:neelima-deshmukh-relation:pune",
+      "source": "person:neelima-deshmukh-relation",
+      "target": "location:pune",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Neelima Deshmukh Relation",
+      "location": "Pune"
+    },
+    {
+      "id": "edge:neelima-deshmukh-relation:residency",
+      "source": "person:neelima-deshmukh-relation",
+      "target": "location:residency",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Neelima Deshmukh Relation",
+      "location": "Residency"
+    },
+    {
+      "id": "edge:raghav-patil:chaturshringi-police-station",
+      "source": "person:raghav-patil",
+      "target": "location:chaturshringi-police-station",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Raghav Patil",
+      "location": "Chaturshringi Police Station"
+    },
+    {
+      "id": "edge:raghav-patil:honda-city",
+      "source": "person:raghav-patil",
+      "target": "location:honda-city",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Raghav Patil",
+      "location": "Honda City"
+    },
+    {
+      "id": "edge:raghav-patil:pune",
+      "source": "person:raghav-patil",
+      "target": "location:pune",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Raghav Patil",
+      "location": "Pune"
+    },
+    {
+      "id": "edge:raghav-patil:residency",
+      "source": "person:raghav-patil",
+      "target": "location:residency",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "fir_01.txt",
+          "classification": "fir_document",
+          "summary": "FIRST INFORMATION REPORT (FIR)\n\nPolice Station: Chaturshringi Police Station, Pune\nFIR No: 77/2025\nDate: 22 February 2025\nTime: 11:30 PM\n\nComplainant:\nName: Neelima Deshmukh\nRelation: Mother of Aarohi Deshmukh\n\nIncident Description:\nMrs. Ne"
+        }
+      ],
+      "person": "Raghav Patil",
+      "location": "Residency"
+    },
+    {
+      "id": "edge:aarohi-deshmukh-date:medical-01-txt-doc",
+      "source": "person:aarohi-deshmukh-date",
+      "target": "location:medical-01-txt-doc",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "medical_01.txt",
+          "classification": "medical_report",
+          "summary": "LOTUS MULTI-SPECIALTY HOSPITAL – MEDICAL REPORT\n\nPatient: Aarohi Deshmukh\nDate: 23 February 2025, 03:10 AM\n\nInjuries:\n- Multiple abrasions on wrists and upper arms\n- 1.5 cm superficial cut on left elbow\n- Psychological acute stress reaction"
+        }
+      ],
+      "person": "Aarohi Deshmukh Date",
+      "location": "medical_01.txt (doc)"
+    },
+    {
+      "id": "edge:morning-evidence:baner-main-road",
+      "source": "person:morning-evidence",
+      "target": "location:baner-main-road",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "scene_01.txt",
+          "classification": "witness_statement",
+          "summary": "CRIME SCENE REPORT\n\nLocation: Gate 1, GreenNest Residency\nDate: 23 February 2025 Morning\n\nEvidence:\n- Trace blood near security cabin (victim's cut)\n- Skid marks consistent with Honda City tires leading to Baner Main Road\n- Footprints: 2 in"
+        }
+      ],
+      "person": "Morning Evidence",
+      "location": "Baner Main Road"
+    },
+    {
+      "id": "edge:morning-evidence:honda-city",
+      "source": "person:morning-evidence",
+      "target": "location:honda-city",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "scene_01.txt",
+          "classification": "witness_statement",
+          "summary": "CRIME SCENE REPORT\n\nLocation: Gate 1, GreenNest Residency\nDate: 23 February 2025 Morning\n\nEvidence:\n- Trace blood near security cabin (victim's cut)\n- Skid marks consistent with Honda City tires leading to Baner Main Road\n- Footprints: 2 in"
+        }
+      ],
+      "person": "Morning Evidence",
+      "location": "Honda City"
+    },
+    {
+      "id": "edge:morning-evidence:residency-date",
+      "source": "person:morning-evidence",
+      "target": "location:residency-date",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "scene_01.txt",
+          "classification": "witness_statement",
+          "summary": "CRIME SCENE REPORT\n\nLocation: Gate 1, GreenNest Residency\nDate: 23 February 2025 Morning\n\nEvidence:\n- Trace blood near security cabin (victim's cut)\n- Skid marks consistent with Honda City tires leading to Baner Main Road\n- Footprints: 2 in"
+        }
+      ],
+      "person": "Morning Evidence",
+      "location": "Residency Date"
+    },
+    {
+      "id": "edge:morning-evidence:sus-road",
+      "source": "person:morning-evidence",
+      "target": "location:sus-road",
+      "weight": 1,
+      "label": "1 doc",
+      "cases": [
+        "debb88929f3b410285adf76100b52249"
+      ],
+      "case_details": [
+        {
+          "case_id": "debb88929f3b410285adf76100b52249",
+          "file": "scene_01.txt",
+          "classification": "witness_statement",
+          "summary": "CRIME SCENE REPORT\n\nLocation: Gate 1, GreenNest Residency\nDate: 23 February 2025 Morning\n\nEvidence:\n- Trace blood near security cabin (victim's cut)\n- Skid marks consistent with Honda City tires leading to Baner Main Road\n- Footprints: 2 in"
+        }
+      ],
+      "person": "Morning Evidence",
+      "location": "Sus Road"
+    }
+  ]
+}

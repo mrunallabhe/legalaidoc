@@ -2,7 +2,7 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Query
 
 from app.config import settings
 from app.models.schemas import CaseGraphResponse, ReportSummary
@@ -16,6 +16,15 @@ case_graph_service = CaseGraphService()
 @router.get("/graph", response_model=CaseGraphResponse)
 async def get_case_graph() -> CaseGraphResponse:
     graph = case_graph_service.build_graph_payload()
+    return CaseGraphResponse(**graph)
+
+
+@router.get("/{case_id}/graph", response_model=CaseGraphResponse)
+async def get_case_graph_for_case(
+    case_id: str,
+    include_cross_case: bool = Query(False, description="Include relationships to other cases"),
+) -> CaseGraphResponse:
+    graph = case_graph_service.build_graph_for_case(case_id, include_cross_case=include_cross_case)
     return CaseGraphResponse(**graph)
 
 

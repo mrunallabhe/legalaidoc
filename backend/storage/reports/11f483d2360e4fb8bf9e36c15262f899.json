@@ -9534,6 +9534,68 @@
   "relationships": [
     {
       "source": "11f483d2360e4fb8bf9e36c15262f899",
+      "target": "1c292850887f4f0eb90e0377c0a151d5",
+      "reasons": [
+        "👤 Same person: Assault/Attempted Theft, Build: Medium/Athletic Complexion:, Critical Incident, Emergency Department Registration, Emergency Physician Registration",
+        "📍 Same location: CityCare Hospital, Clinical Ultrasound, FC Road, PUNE, Sai Apartment",
+        "🗡️ Same weapon type: Knife, weapon",
+        "🩺 Similar injuries: stable",
+        "⚡ Matching event types: location_exit, observation",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 6,
+      "similarity": 0.0,
+      "shared_entities": {
+        "persons": [
+          "Assault/Attempted Theft",
+          "Build: Medium/Athletic Complexion:",
+          "Critical Incident",
+          "Emergency Department Registration",
+          "Emergency Physician Registration",
+          "Frame Rate",
+          "Medico-Legal Case",
+          "NASSCOM Certified Professional Reviewed",
+          "Neha Deshmukh",
+          "Pattern Analysis:",
+          "Primary Injury",
+          "Priya Deshmukh",
+          "Pune DEPARTMENT",
+          "Pune Years",
+          "Rahul Patil",
+          "Secondary Injury",
+          "Suresh Desai",
+          "Vikram Patel",
+          "Witness Involvement"
+        ],
+        "locations": [
+          "CityCare Hospital",
+          "Clinical Ultrasound",
+          "FC Road",
+          "PUNE",
+          "Sai Apartment",
+          "Sai Apartment Complex",
+          "Shivaji Nagar"
+        ],
+        "weapons": [
+          "Knife",
+          "weapon"
+        ],
+        "injuries": [
+          "stable"
+        ],
+        "events": [
+          "location_exit",
+          "observation"
+        ],
+        "dates": [
+          "2025-03-28",
+          "2025-11-28",
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "11f483d2360e4fb8bf9e36c15262f899",
       "target": "0fa864a92a084855a36d166010344266",
       "reasons": [
         "📍 Same location: Pune, Sai Apartment",
@@ -10266,6 +10328,104 @@
         ],
         "events": [
           "location_exit",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28",
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "11f483d2360e4fb8bf9e36c15262f899",
+      "target": "0fe895b119cd47cabca9ad0aa34ba6d9",
+      "reasons": [
+        "🗡️ Same weapon type: weapon",
+        "⚡ Matching event types: violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "weapons": [
+          "weapon"
+        ],
+        "events": [
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28",
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "11f483d2360e4fb8bf9e36c15262f899",
+      "target": "1849dbbb914649359c883c4086d7d774",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28",
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "11f483d2360e4fb8bf9e36c15262f899",
+      "target": "2d105a5c22a341bcbde665cf65d8f66c",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
+          "violence"
+        ],
+        "dates": [
+          "2025-11-28",
+          "2025-11-29"
+        ]
+      }
+    },
+    {
+      "source": "11f483d2360e4fb8bf9e36c15262f899",
+      "target": "38cc0a2547c54765b4c1052f2749fd3f",
+      "reasons": [
+        "📍 Same location: Pune",
+        "⚡ Matching event types: location_exit, observation, violence",
+        "🕒 Incidents within 48 hours"
+      ],
+      "weight": 3,
+      "similarity": 0.0,
+      "shared_entities": {
+        "locations": [
+          "Pune"
+        ],
+        "events": [
+          "location_exit",
+          "observation",
           "violence"
         ],
         "dates": [

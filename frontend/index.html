@@ -201,6 +201,52 @@
         border: 1px solid rgba(102, 126, 234, 0.2);
       }
       
+      .case-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+      
+      .case-card {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.1rem 1.25rem;
+        background: rgba(15, 23, 42, 0.7);
+        border-radius: 12px;
+        border: 1px solid rgba(148, 163, 184, 0.2);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        border-left: 4px solid #667eea;
+      }
+      
+      .case-card h3 {
+        margin: 0 0 0.35rem 0;
+        font-size: 1rem;
+        color: #e2e8f0;
+      }
+      
+      .case-card p {
+        margin: 0.15rem 0;
+        color: #94a3b8;
+        font-size: 0.9rem;
+      }
+      
+      .case-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.4rem;
+      }
+      
+      .button-compact {
+        width: auto !important;
+        padding: 0.6rem 1.2rem;
+        font-size: 0.85rem;
+        letter-spacing: 0.2px;
+        box-shadow: 0 4px 12px rgba(102, 126, 234, 0.35);
+      }
+      
       .content-section h3 {
         margin-top: 0;
         color: #b8a9ff;
@@ -274,8 +320,18 @@
       </div>
     </section>
 
+    <section id="cases-section">
+      <h2>Existing Cases</h2>
+      <div id="case-list" class="case-list">
+        <em style="color: #94a3b8;">Loading cases...</em>
+      </div>
+    </section>
+
     <section>
       <h2>Analysis Report</h2>
+      <div id="case-meta" style="margin-bottom: 1rem; padding: 0.75rem 1rem; border-radius: 8px; background: rgba(15, 15, 30, 0.6); border: 1px solid rgba(102, 126, 234, 0.3); color: #cbd5f5; font-size: 0.95rem;">
+        <strong>Case:</strong> No case processed yet.
+      </div>
       <textarea id="report-output" readonly placeholder="Upload a file to see the analysis report. The system will automatically process it and display results here."></textarea>
     </section>
 
@@ -311,6 +367,117 @@
       function updateProgress(percent) {
         const progressFill = document.getElementById("progress-fill");
         progressFill.style.width = percent + "%";
+      }
+
+      async function refreshCaseList() {
+        const listEl = document.getElementById("case-list");
+        if (!listEl) {
+          return;
+        }
+        try {
+          const res = await fetch(`${API}/cases`);
+          if (!res.ok) {
+            throw new Error(`Server responded with ${res.status}`);
+          }
+          const cases = await res.json();
+          if (!Array.isArray(cases) || cases.length === 0) {
+            listEl.innerHTML = '<em style="color:#94a3b8;">No cases processed yet. Upload evidence to create the first case.</em>';
+            return;
+          }
+          cases.sort((a, b) => {
+            const aDate = a.created_at ? new Date(a.created_at) : 0;
+            const bDate = b.created_at ? new Date(b.created_at) : 0;
+            return bDate - aDate;
+          });
+          listEl.innerHTML = cases.slice(0, 6).map((caseMeta) => {
+            const created = caseMeta.created_at ? new Date(caseMeta.created_at).toLocaleString() : "Unknown";
+            const fileCount = Array.isArray(caseMeta.files) ? caseMeta.files.length : 0;
+            return `
+              <div class="case-card">
+                <div>
+                  <h3>${caseMeta.case_id}</h3>
+                  <p>Created: ${created}</p>
+                  <p>Files: ${fileCount}</p>
+                </div>
+                <div class="case-actions">
+                  <button type="button" class="button-compact" onclick="loadExistingCase('${caseMeta.case_id}')">View Case</button>
+                  ${caseMeta.graph_path ? '<span style="color:#94a3b8; font-size:0.75rem;">Graph saved</span>' : ""}
+                </div>
+              </div>
+            `;
+          }).join("");
+        } catch (error) {
+          console.error("Error loading case list:", error);
+          listEl.innerHTML = `<span style="color:#f87171;">Unable to load cases: ${error.message}</span>`;
+        }
+      }
+
+      async function loadExistingCase(caseId) {
+        if (!caseId) {
+          return;
+        }
+        try {
+          showStatus(`Loading case ${caseId}...`, true);
+          const res = await fetch(`${API}/reports/${caseId}`);
+          if (res.status === 202) {
+            showStatus(`⏳ Case ${caseId} is still processing. Please try again shortly.`, false);
+            return;
+          }
+          if (!res.ok) {
+            const errText = await res.text();
+            throw new Error(errText || res.statusText || "Unable to fetch report");
+          }
+          const reportData = await res.json();
+          if (!reportData.case_id) {
+            reportData.case_id = caseId;
+          }
+          updateCaseMeta(reportData);
+          const formattedReport = formatReport(reportData);
+          document.getElementById("report-output").value = formattedReport;
+          
+          let graphLoaded = false;
+          try {
+            const graphRes = await fetch(`${API}/cases/${caseId}/graph`);
+            if (graphRes.ok) {
+              const graphJson = await graphRes.json();
+              await loadAndDisplayGraph(graphJson, caseId);
+              graphLoaded = true;
+            }
+          } catch (graphError) {
+            console.warn(`Graph fetch failed for ${caseId}:`, graphError.message);
+          }
+          if (!graphLoaded) {
+            await loadAndDisplayGraph(reportData, caseId);
+          }
+          showStatus(`✅ Case ${caseId} loaded below.`, false);
+        } catch (error) {
+          console.error("loadExistingCase error:", error);
+          showStatus(`❌ Could not load case ${caseId}: ${error.message}`, false);
+        }
+      }
+
+      function updateCaseMeta(reportData) {
+        const banner = document.getElementById("case-meta");
+        if (!banner) {
+          return;
+        }
+        if (!reportData || !reportData.case_id) {
+          banner.innerHTML = "<strong>Case:</strong> No case processed yet.";
+          return;
+        }
+        const docCount =
+          (reportData.preview?.extracted_content && reportData.preview.extracted_content.length) ||
+          (reportData.preview?.evidence_map?.files && reportData.preview.evidence_map.files.length) ||
+          0;
+        const inconsistencyCount = Array.isArray(reportData.preview?.inconsistencies)
+          ? reportData.preview.inconsistencies.length
+          : reportData.inconsistencies || 0;
+        banner.innerHTML = `
+          <div><strong>Case:</strong> ${reportData.case_id}</div>
+          <div style="margin-top: 0.35rem; font-size: 0.85rem; color: #94a3b8;">
+            Documents: ${docCount} • Inconsistencies: ${inconsistencyCount}
+          </div>
+        `;
       }
 
 
@@ -641,9 +808,12 @@
         return formattedReport;
       }
 
-      async function loadAndDisplayGraph(reportData) {
+      async function loadAndDisplayGraph(reportDataOrGraph, caseId = null) {
         // Get graph section element at function level for scope
         const graphSectionEl = document.getElementById('graph-section');
+        const graphInfo = document.getElementById('graph-info');
+        const graphContainer = document.getElementById('graph-container');
+        const activeCaseId = caseId || (reportDataOrGraph && reportDataOrGraph.case_id) || 'unknown';
         
         try {
           // Wait for vis-network to load if not already loaded
@@ -656,7 +826,6 @@
           // Check if vis-network is loaded
           if (typeof vis === 'undefined' || !vis.Network) {
             console.error("vis-network library not loaded after waiting");
-            const graphInfo = document.getElementById('graph-info');
             if (graphInfo && graphSectionEl) {
               graphInfo.innerHTML = '<strong style="color: #ef4444;">Error:</strong> Graph visualization library failed to load. Please refresh the page or check your internet connection.';
               graphSectionEl.style.display = 'block';
@@ -666,34 +835,154 @@
           
           console.log("vis-network library loaded successfully");
           
-          // Extract persons and locations from current case files
-          if (!reportData || !reportData.preview || !reportData.preview.extracted_content) {
-            console.log("No report data available for graph");
-            return;
+          let graphPayload = null;
+          let extractedContent = null;
+
+          if (reportDataOrGraph && Array.isArray(reportDataOrGraph.nodes) && Array.isArray(reportDataOrGraph.edges)) {
+            graphPayload = reportDataOrGraph;
+          } else {
+            const reportData = reportDataOrGraph;
+            if (reportData && reportData.preview && Array.isArray(reportData.preview.extracted_content)) {
+              extractedContent = reportData.preview.extracted_content;
+            }
           }
           
-          const extractedContent = reportData.preview.extracted_content;
+          // Minimal rendering options shared by both graph modes
+          const minimalOptions = {
+            nodes: { borderWidth: 2 },
+            edges: { width: 2 },
+            physics: { enabled: true },
+            interaction: { hover: true }
+          };
           
-          // Collect all unique persons and locations from all files
+          // If server returned a graph payload, use it directly
+          if (graphPayload) {
+            if (!graphContainer) {
+              console.error("Graph container element not found");
+              return;
+            }
+            const serverNodes = Array.isArray(graphPayload.nodes) ? graphPayload.nodes : [];
+            const serverEdges = Array.isArray(graphPayload.edges) ? graphPayload.edges : [];
+            
+            if (graphSectionEl) {
+              graphSectionEl.style.display = 'block';
+            }
+            graphContainer.innerHTML = '<div style="display: flex; align-items: center; justify-content: center; height: 100%; color: #9ca3af;">Rendering graph...</div>';
+            
+            if (!serverNodes.length) {
+              graphContainer.innerHTML = '<div style="display: flex; align-items: center; justify-content: center; height: 100%; color: #9ca3af;">No named persons or locations detected for this case.</div>';
+              if (graphInfo) {
+                graphInfo.innerHTML = `<div><strong>Case:</strong> ${activeCaseId}</div><div style="margin-top:0.35rem;">No graphable entities found.</div>`;
+              }
+              return;
+            }
+            
+            const normalizedNodes = serverNodes.map((n, idx) => {
+              const id = n.id || `node-${idx}`;
+              const kind = (n.type || 'entity').toLowerCase();
+              const isPerson = kind === 'person';
+              const titleParts = [
+                `${isPerson ? 'Person' : 'Location'}: ${n.label || n.id || id}`
+              ];
+              if (Array.isArray(n.cases) && n.cases.length) {
+                titleParts.push(`Cases: ${n.cases.join(', ')}`);
+              }
+              return {
+                id,
+                label: n.label || n.id || id,
+                title: titleParts.join('\n'),
+                color: isPerson
+                  ? { background: '#667eea', border: '#764ba2' }
+                  : { background: '#10b981', border: '#059669' },
+                shape: isPerson ? 'ellipse' : 'box',
+                font: { color: '#ffffff', size: 14, face: 'Segoe UI', bold: true },
+                borderWidth: 2,
+                size: 25,
+              };
+            });
+            
+            const normalizedEdges = serverEdges.map((e, idx) => {
+              const tooltipParts = [];
+              if (Array.isArray(e.cases) && e.cases.length) {
+                tooltipParts.push(`Case(s): ${e.cases.join(', ')}`);
+              }
+              if (Array.isArray(e.case_details)) {
+                e.case_details.forEach(detail => {
+                  if (!detail) {
+                    return;
+                  }
+                  const fileLabel = detail.file || 'document';
+                  const description = detail.summary || detail.classification || '';
+                  tooltipParts.push(`${fileLabel}: ${description}`.trim());
+                });
+              }
+              return {
+                id: e.id || `edge-${idx}`,
+                from: e.source,
+                to: e.target,
+                label: e.label || (e.weight ? `${e.weight} link(s)` : undefined),
+                width: Math.max(1, e.weight || 1),
+                title: tooltipParts.join('\n') || undefined,
+                color: { color: '#667eea', highlight: '#8b5cf6' },
+                arrows: { to: { enabled: false } }
+              };
+            });
+            
+            await new Promise(resolve => setTimeout(resolve, 100));
+            graphContainer.innerHTML = '';
+            new vis.Network(graphContainer, { nodes: normalizedNodes, edges: normalizedEdges }, minimalOptions);
+            
+            if (graphInfo) {
+              graphInfo.innerHTML = `
+                <div style="display:flex; gap:1.5rem; flex-wrap:wrap; align-items:center;">
+                  <div><strong>Case:</strong> ${activeCaseId}</div>
+                  <div>Nodes: ${normalizedNodes.length}</div>
+                  <div>Links: ${normalizedEdges.length}</div>
+                </div>
+                <div style="margin-top: 0.5rem; font-size: 0.85rem; color: #9ca3af;">
+                  <span style="display: inline-block; width: 12px; height: 12px; background: #667eea; border-radius: 50%; margin-right: 5px;"></span>Person
+                  <span style="display: inline-block; width: 12px; height: 12px; background: #10b981; margin-left: 15px; margin-right: 5px;"></span>Location
+                  <span style="margin-left: 15px;">• Hover edges for document summaries • Drag to rearrange</span>
+                </div>
+              `;
+            }
+            return;
+          }
+
+          // Fallback: build graph from extracted preview data
+          if (!Array.isArray(extractedContent) || extractedContent.length === 0) {
+            if (graphSectionEl) {
+              graphSectionEl.style.display = 'block';
+            }
+            if (graphContainer) {
+              graphContainer.innerHTML = `<div style="display:flex;align-items:center;justify-content:center;height:100%;color:#9ca3af;">Graph data not available for case ${activeCaseId}. Consider reprocessing or uploading more evidence.</div>`;
+            }
+            if (graphInfo) {
+              graphInfo.innerHTML = `<strong>Case ${activeCaseId}:</strong> No graph-ready evidence found.`;
+            }
+            return;
+          }
+
           const allPersons = new Set();
           const allLocations = new Set();
-          const personLocationMap = new Map(); // person -> Set of locations they appear with
+          const personLocationMap = new Map();
           
           extractedContent.forEach(content => {
-            const persons = content.persons || [];
-            const locations = content.locations || [];
+            const persons = Array.isArray(content.persons) ? content.persons : [];
+            const locations = Array.isArray(content.locations) ? content.locations : [];
             
             persons.forEach(person => {
               if (person && typeof person === 'string' && person.trim().length > 0) {
-                allPersons.add(person.trim());
-                // Track which locations this person appears with
-                if (!personLocationMap.has(person.trim())) {
-                  personLocationMap.set(person.trim(), new Set());
+                const trimmed = person.trim();
+                allPersons.add(trimmed);
+                if (!personLocationMap.has(trimmed)) {
+                  personLocationMap.set(trimmed, new Set());
                 }
                 locations.forEach(loc => {
                   if (loc && typeof loc === 'string' && loc.trim().length > 0) {
-                    allLocations.add(loc.trim());
-                    personLocationMap.get(person.trim()).add(loc.trim());
+                    const locTrimmed = loc.trim();
+                    allLocations.add(locTrimmed);
+                    personLocationMap.get(trimmed).add(locTrimmed);
                   }
                 });
               }
@@ -706,17 +995,14 @@
             });
           });
           
-          // Always show graph section
           if (graphSectionEl) {
             graphSectionEl.style.display = 'block';
           }
           
           if (allPersons.size === 0 && allLocations.size === 0) {
             console.log("No persons or locations found in current case");
-            const graphInfo = document.getElementById('graph-info');
-            const graphContainer = document.getElementById('graph-container');
             if (graphInfo) {
-              graphInfo.innerHTML = '<strong>No entities found.</strong> No persons or locations were extracted from the uploaded files.';
+              graphInfo.innerHTML = `<strong>Case ${activeCaseId}:</strong> No persons or locations were extracted from the uploaded files.`;
             }
             if (graphContainer) {
               graphContainer.innerHTML = '<div style="display: flex; align-items: center; justify-content: center; height: 100%; color: #9ca3af; font-size: 1.1rem;">No persons or locations found in this case.</div>';
@@ -726,7 +1012,6 @@
           
           console.log("Found", allPersons.size, "persons and", allLocations.size, "locations");
           
-          // Create nodes - simple person and location nodes
           const nodes = [];
           
           // Add person nodes
@@ -863,7 +1148,7 @@
             }
           };
           
-          const container = document.getElementById('graph-container');
+          const container = graphContainer;
           if (!container) {
             console.error("Graph container element not found");
             return;
@@ -885,16 +1170,16 @@
           
           // Create network
           try {
-            const network = new vis.Network(container, data, options);
+              const network = new vis.Network(container, data, options);
             console.log("Graph network created successfully with", nodes.length, "nodes and", edges.length, "edges");
           
           // Update graph info
-          const graphInfo = document.getElementById('graph-info');
           if (graphInfo) {
             const personCount = nodes.filter(n => n.shape === 'ellipse').length;
             const locationCount = nodes.filter(n => n.shape === 'box').length;
             graphInfo.innerHTML = `
-              <div style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;">
+              <div style="display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap;">
+                <div><strong style="color: #e2e8f0;">Case:</strong> <span style="color: #cbd5f5;">${activeCaseId}</span></div>
                 <div><strong style="color: #667eea;">Persons:</strong> <span style="color: #e2e8f0;">${personCount}</span></div>
                 <div><strong style="color: #10b981;">Locations:</strong> <span style="color: #e2e8f0;">${locationCount}</span></div>
                 <div><strong style="color: #9ca3af;">Connections:</strong> <span style="color: #e2e8f0;">${edges.length}</span></div>
@@ -935,9 +1220,7 @@
           
         } catch (error) {
           console.error("Error loading graph:", error);
-          const graphInfo = document.getElementById('graph-info');
           const graphSectionErr = document.getElementById('graph-section');
-          const graphContainer = document.getElementById('graph-container');
           if (graphInfo) {
             graphInfo.innerHTML = `<strong style="color: #ef4444;">Error loading graph:</strong> ${error.message}`;
           }
@@ -949,6 +1232,9 @@
           }
         }
       }
+
+      window.loadExistingCase = loadExistingCase;
+      refreshCaseList();
 
       document.getElementById("upload-form").addEventListener("submit", async (e) => {
         e.preventDefault();
@@ -1106,6 +1392,8 @@
             throw new Error("Received invalid report data from server. Please check server logs.");
           }
 
+          updateCaseMeta(reportData);
+
           showStatus("Processing complete! Generating report...", true);
           updateProgress(100);
 
@@ -1115,10 +1403,24 @@
           document.getElementById("report-output").value = formattedReport;
 
           showStatus("✅ Analysis complete! Report generated below.", false);
+          refreshCaseList();
           
           // Load and display graph (with delay to ensure vis-network is loaded)
           setTimeout(async () => {
-            await loadAndDisplayGraph(jsonData);
+            // Prefer server-provided per-case graph if available
+            try {
+              if (reportData && reportData.case_id) {
+                const graphRes = await fetch(`${API}/cases/${reportData.case_id}/graph`);
+                if (graphRes.ok) {
+                  const graphJson = await graphRes.json();
+                  await loadAndDisplayGraph(graphJson, reportData.case_id);
+                  return;
+                }
+              }
+            } catch (err) {
+              console.warn('Could not load persisted case graph, falling back to local preview graph', err.message);
+            }
+            await loadAndDisplayGraph(reportData, reportData.case_id);
           }, 500);
           
           // Hide progress after 3 seconds
@@ -1131,6 +1433,7 @@
           showStatus(`❌ Error: ${error.message}`, false);
           const errorDetails = `Error: ${error.message}\n\nPlease try again or check:\n1. Server is running\n2. File format is supported (.pdf, .txt, .jpg, .png)\n3. File is not corrupted\n4. Check browser console (F12) for more details`;
           document.getElementById("report-output").value = errorDetails;
+          updateCaseMeta(null);
         }
       });
     </script>

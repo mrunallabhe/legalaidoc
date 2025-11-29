@@ -93,6 +93,11 @@ Models download automatically on first use (~600MB total):
  - `POST /evidence/process_case` - Process a full case (all files in `storage/case_data/{case_id}/raw_files/`)
 - `GET /reports/{case_id}` - Get analysis report (JSON)
 - `GET /reports/{case_id}/pdf` - Download PDF report
+- `POST /cases` - Create a new case (title/description optional)
+- `POST /cases/{case_id}/upload` - Upload a file to an existing case
+- `GET /cases` - List all cases
+- `GET /cases/{case_id}` - Get case metadata
+- `GET /cases/{case_id}/graph` - Retrieve persisted per-case graph JSON
 
 ### System Requirements
 
